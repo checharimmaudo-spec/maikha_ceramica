@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#cf6317",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211811",
+                        "earth-green": "#868e7d",
+                        "earth-beige": "#e5e0d8",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <!-- Top Navigation -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 lg:px-20 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="MAIKHA.html" class="flex items-center gap-2 text-primary hover:opacity-80 transition-opacity">
+                <span class="material-symbols-outlined text-3xl">filter_vintage</span>
+                <h2 class="text-xl font-black tracking-tight">MAIKHA</h2>
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors text-primary"
+                    href="MAIKHA.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="historia.html">Historia</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="tienda.html">Tienda Online</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="#clases">Clases</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="javascript:void(0)"
+                    onclick="openContactModal()">Contacto</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+                </button>
+                <button class="p-2 rounded-full hover:bg-primary/10 transition-colors">
+                </button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-black/40 z-10"></div>
+                <img alt="Pottery process" class="w-full h-full object-cover"
+                    data-alt="Hands shaping clay on a pottery wheel"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyteiLwiAikUO0zkyuLy8B432PyXPA9Uz5bRrnYHqsMC8L18xUKauwiemCvAWWkqYk49TKLY-d6K7hBkr6aF1d953lt9dZCJs2iCK4loxDhF4Y0NijCtpnnhFNruXJBYmiS2TxsGNGdyBry7E13ydPbIZQCI2c-iuvG6lGvvQxB1jjx9coo4JRouU2x-N88cfmEoLHmi6NYNfem3xdWNzpXnBOR-F2vOihZxYZToNy8gSbnAmOlKV9TxpXd9pfvRtWzFglB1NLWLQ" />
+            </div>
+            <div class="relative z-20 text-center px-4">
+                <h1 class="text-white text-6xl md:text-8xl font-black mb-4 tracking-tighter">MAIKHA</h1>
+                <p class="text-white/90 text-lg md:text-xl font-light tracking-widest uppercase">Conectar con nuestra
+                    esencia y centro</p>
+                <div class="mt-8">
+                    <a href="historia.html"
+                        class="inline-block bg-primary text-white px-8 py-3 rounded-full font-bold hover:scale-105 transition-transform">
+                        Conoce nuestra historia
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Our Story -->
+        <section class="py-20 px-6 lg:px-20 max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary">¡Hola, bienvenidos!</h2>
+                    <p class="text-lg leading-relaxed text-slate-700 dark:text-slate-300">
+                        "Mi nombre es Maira, creadora y profesora en MAIKHA. En mis clases, la
+                        perfección es una distracción. Lo que buscamos aquí es la conexión. La tierra es nuestra
+                        maestra: ella no se apresura, ella cede, ella resiste y, finalmente, toma forma. Si logran
+                        escuchar lo que la tierra les dice mientras la trabajan, habrán aprendido más sobre ustedes
+                        mismos que sobre la técnica en sí misma".
+                    </p>
+                    <p class="text-lg leading-relaxed text-slate-700 dark:text-slate-300">
+                        "Los invito a que este espacio no sea solo un curso, sino una práctica de presencia. Vamos a
+                        ensuciarnos las manos para limpiar un poco la mente".
+                    </p>
+                    <div class="flex items-center gap-6 pt-6 border-t border-primary/20">
+                        <div class="size-20 rounded-full bg-earth-beige overflow-hidden">
+                            <img alt="Maira Profile" class="w-full h-full object-cover"
+                                data-alt="Portrait of Maira the creator" src="maikha_profile_3.png" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-xl">Maira</h4>
+                            <p class="text-primary font-medium">Creadora y Profesora</p>
+                            <p class="text-sm opacity-70 italic">"El alma detrás de las piezas"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+                        <img alt="Maira Profile" class="w-full h-full object-cover"
+                            data-alt="Portrait of Maira the creator" src="maikha_profile_3.png" />
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-earth-green text-white p-8 rounded-xl hidden lg:block">
+                        <p class="text-2xl font-display font-light italic">Hecho a mano, con amor.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Values Section -->
+        <section class="bg-earth-beige/30 dark:bg-primary/5 py-24 px-6">
+            <div class="max-w-4xl mx-auto text-center space-y-8">
+                <span class="material-symbols-outlined text-5xl text-earth-green">self_improvement</span>
+                <h2 class="text-4xl font-black">Aquí y Ahora</h2>
+                <p class="text-xl text-slate-600 dark:text-slate-400 italic">
+                    Creemos en el poder de la tierra para regresarnos al presente. Maikha es un refugio de la velocidad
+                    de la ciudad y el brillo constante de las pantallas. Cada pieza es una invitación a tocar, sentir y
+                    respirar.
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 pt-10">
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-2">park</span>
+                        <h3 class="font-bold mb-2">Conexión con la Tierra</h3>
+                        <p class="text-sm opacity-80">Volver a los orígenes a través de materiales naturales.</p>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-2">timer_off</span>
+                        <h3 class="font-bold mb-2">Desconexión Digital</h3>
+                        <p class="text-sm opacity-80">Un espacio libre de pantallas, lleno de tacto y presencia.</p>
+                    </div>
+                    <div class="p-6">
+                        <span class="material-symbols-outlined text-primary text-3xl mb-2">favorite</span>
+                        <h3 class="font-bold mb-2">Ritmo Humano</h3>
+                        <p class="text-sm opacity-80">Respetamos los tiempos de secado, horneado y creación.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Classes Section -->
+        <section id="clases" class="py-24 bg-primary/[0.07] dark:bg-primary/10">
+            <div class="max-w-7xl mx-auto px-6 lg:px-20 grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1">
+                    <div class="space-y-6">
+                        <img src="WhatsApp Image 2026-03-10 at 00.50.50.jpeg" alt="Persona haciendo cerámica artesanal"
+                            class="rounded-2xl w-full aspect-[4/3] object-cover shadow-2xl" />
+                    </div>
+                </div>
+
+                <div class="space-y-12 order-1 md:order-2">
+                    <div class="space-y-6">
+                        <h2 class="text-4xl font-bold text-primary">Aprende con nosotros</h2>
+                        <p class="text-lg leading-relaxed">
+                            Nuestras clases de torno son un viaje de amor y paciencia. Queremos que sientas la arcilla
+                            cediendo ante tus manos, transformando una idea en una pieza única.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div
+                            class="flex gap-6 p-6 rounded-xl bg-white dark:bg-background-dark shadow-sm border border-primary/10 items-center">
+                            <span class="material-symbols-outlined text-primary text-4xl">location_on</span>
+                            <div>
+                                <h4 class="font-bold text-xl">Clases Presenciales</h4>
+                                <p class="opacity-80">En nuestro taller, compartiendo mate, música y creatividad en
+                                    vivo.</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex gap-6 p-6 rounded-xl bg-white dark:bg-background-dark shadow-sm border border-primary/10 items-center">
+                            <span class="material-symbols-outlined text-primary text-4xl">laptop_chromebook</span>
+                            <div>
+                                <h4 class="font-bold text-xl">Taller Online</h4>
+                                <p class="opacity-80">Desde la comodidad de tu hogar, con videos paso a paso y asesoría
+                                    personalizada.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 px-6 text-center">
+            <div class="max-w-3xl mx-auto space-y-8">
+                <h2 class="text-3xl md:text-5xl font-black leading-tight">
+                    ¡Sumate a nuestras clases! Escribinos y te pasamos mas informacion.
+                </h2>
+                <div class="flex flex-wrap justify-center gap-4 text-xl md:text-2xl font-light text-slate-500">
+                    <span>Maikha es <span class="text-primary font-bold">ARTE</span></span>
+                    <span class="hidden md:inline">•</span>
+                    <span>Conexión</span>
+                    <span class="hidden md:inline">•</span>
+                    <span>Evolución</span>
+                </div>
+                <div class="pt-6">
+                    <button
+                        class="inline-flex items-center gap-2 border-2 border-primary text-primary px-8 py-3 rounded-full font-bold hover:bg-primary hover:text-white transition-all"
+                        onclick="openContactModal()">
+                        Escribinos <span class="material-symbols-outlined">mail</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-6 lg:px-20">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2 space-y-4">
+                <div class="flex items-center gap-2 text-white">
+                    <span class="material-symbols-outlined">
+                        <h2 class="text-xl font-bold tracking-tight">MAIKHA</h2>
+                </div>
+                <p class="max-w-sm">Taller de cerámica artesanal dedicado a la creación de piezas con alma y la
+                    enseñanza de este noble oficio.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Navegación</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a class="hover:text-primary" href="#">Cursos Presenciales</a></li>
+                    <li><a class="hover:text-primary" href="#">Cursos Online</a></li>
+                    <li><a class="hover:text-primary" href="#">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Seguinos</h4>
+                <div class="flex gap-4">
+                    <a class="p-2 bg-slate-800 rounded-full hover:bg-primary transition-colors" href="#">
+                        <span class="material-symbols-outlined text-white">camera</span>
+                    </a>
+                    <a class="p-2 bg-slate-800 rounded-full hover:bg-primary transition-colors" href="#">
+                        <span class="material-symbols-outlined text-white">mail</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-12 mt-12 border-t border-slate-800 text-xs text-center">
+            © 2024 MAIKHA Cerámica Artesanal. Todos los derechos reservados.
+        </div>
+    </footer>
+    <!-- Contact Modal -->
+    <div id="contactModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-background-dark/80 backdrop-blur-sm" onclick="closeContactModal()"></div>
+        <div
+            class="relative bg-white dark:bg-background-dark w-full max-w-lg rounded-2xl shadow-2xl p-8 border border-primary/20 overflow-hidden">
+            <!-- Form Container -->
+            <div id="formContainer">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-3xl font-bold text-primary">¡Hola! Comentanos lo que necesites, a la brevedad te
+                        contactamos. Gracias</h3>
+                    <button onclick="closeContactModal()" class="text-slate-500 hover:text-primary transition-colors">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+                <form id="contactForm" class="space-y-4">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold uppercase opacity-60">Nombre</label>
+                            <input required type="text" name="name"
+                                class="w-full bg-slate-100 dark:bg-white/5 border-none rounded-lg p-3 focus:ring-2 focus:ring-primary"
+                                placeholder="Tu nombre">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold uppercase opacity-60">Apellido</label>
+                            <input required type="text" name="surname"
+                                class="w-full bg-slate-100 dark:bg-white/5 border-none rounded-lg p-3 focus:ring-2 focus:ring-primary"
+                                placeholder="Tu apellido">
+                        </div>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase opacity-60">Teléfono</label>
+                        <input required type="tel" name="phone"
+                            class="w-full bg-slate-100 dark:bg-white/5 border-none rounded-lg p-3 focus:ring-2 focus:ring-primary"
+                            placeholder="Tu número">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase opacity-60">Email</label>
+                        <input required type="email" name="email"
+                            class="w-full bg-slate-100 dark:bg-white/5 border-none rounded-lg p-3 focus:ring-2 focus:ring-primary"
+                            placeholder="tu@email.com">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold uppercase opacity-60">Interés</label>
+                        <textarea required name="interest" rows="3"
+                            class="w-full bg-slate-100 dark:bg-white/5 border-none rounded-lg p-3 focus:ring-2 focus:ring-primary"
+                            placeholder="¿En qué te podemos ayudar?"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-primary text-white font-bold py-4 rounded-xl hover:scale-[1.02] transition-transform shadow-lg shadow-primary/20 mt-4">
+                        Enviar
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success Container -->
+            <div id="successContainer" class="hidden text-center py-12 space-y-6">
+                <div class="size-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto">
+                    <span class="material-symbols-outlined text-4xl">check_circle</span>
+                </div>
+                <div class="space-y-2">
+                    <h3 class="text-2xl font-bold">Email enviado</h3>
+                    <p class="text-slate-500">Te contactaremos a la brevedad.</p>
+                </div>
+                <button onclick="resetAndClose()"
+                    class="bg-primary text-white font-bold px-8 py-3 rounded-full hover:scale-105 transition-transform">
+                    Volver al home
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Logic -->
+    <script>
+        function openContactModal() {
+            document.getElementById('contactModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeContactModal() {
+            document.getElementById('contactModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function resetAndClose() {
+            document.getElementById('contactForm').reset();
+            document.getElementById('formContainer').classList.remove('hidden');
+            document.getElementById('successContainer').classList.add('hidden');
+            closeContactModal();
+        }
+
+        document.getElementById('contactForm')?.addEventListener('submit', function (e) {
+            e.preventDefault();
+            // Simulate sending
+            document.getElementById('formContainer').classList.add('hidden');
+            document.getElementById('successContainer').classList.remove('hidden');
+        });
+    </script>
+</body>
+
+</html>
